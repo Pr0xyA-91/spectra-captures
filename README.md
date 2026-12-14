@@ -1,7 +1,7 @@
 # SPECTRA Community Telemetry & EEPROM Capture Database
 
 [![Capture Validation](https://github.com/Pr0xyA-91/spectra-captures/actions/workflows/validate_and_index.yml/badge.svg)](https://github.com/Pr0xyA-91/spectra-captures/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 Public community repository of diagnostic EEPROM dumps, hardware bus gateway vectors, and official service software ground-truth datasets for **SPECTRA Universal Hardware Diagnostics Suite**.
 
@@ -75,4 +75,4 @@ All dumps collected in this repository are strictly diagnostic telemetry:
 
 ## 📜 License
 
-Licensed under the [MIT License](LICENSE). Contributions automatically fall under the same license.
+Licensed under the [MIT License](https://opensource.org/licenses/MIT). Contributions automatically fall under the same license.
